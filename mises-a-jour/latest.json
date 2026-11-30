@@ -1,0 +1,15 @@
+{
+  "version": "0.10.1",
+  "notes": "- Mise à jour automatique servie par le site public d'Écrin Studio (la 0.10.0 interrogeait une\n  adresse non publiée) : installer la 0.10.1 une fois à la main, les suivantes s'installeront seules.",
+  "pub_date": "2026-11-30T08:51:44.683Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ05NS0hIY0N4ZW52YitVMDR1MmFqOEFnQS9qYy8yNjBQSjJCcDlYYnRxZ3U3YnRNYlFBYVJSRUZGenQ3YVJzM0RYZHlaRVFMNWxLOUphOVM1bS85V1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI4NzAzCWZpbGU6RWNyaW4uU3R1ZGlvXzAuMTAuMV94NjQtc2V0dXAuZXhlCmNkVlN3R3l5SDN0cS9uNkNSNWlLZThFWkZsSFNRbVZndFBDSXNhZ0VZUi9DeDFUcWEweWRvR1FYMnNmdXVuS3ZyQXRXeWlBTXdseDJEL2VrL25QSURRPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.10.1_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ05NS0hIY0N4ZW52YitVMDR1MmFqOEFnQS9qYy8yNjBQSjJCcDlYYnRxZ3U3YnRNYlFBYVJSRUZGenQ3YVJzM0RYZHlaRVFMNWxLOUphOVM1bS85V1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI4NzAzCWZpbGU6RWNyaW4uU3R1ZGlvXzAuMTAuMV94NjQtc2V0dXAuZXhlCmNkVlN3R3l5SDN0cS9uNkNSNWlLZThFWkZsSFNRbVZndFBDSXNhZ0VZUi9DeDFUcWEweWRvR1FYMnNmdXVuS3ZyQXRXeWlBTXdseDJEL2VrL25QSURRPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.10.1_x64-setup.exe"
+    }
+  }
+}
