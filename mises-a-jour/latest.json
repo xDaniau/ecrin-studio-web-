@@ -1,15 +1,15 @@
 {
-  "version": "0.11.0",
-  "notes": "- **Nouvelle interface** : sur écran large, la scène 3D occupe toute la fenêtre et les panneaux\n  (barre d'outils, éléments, propriétés, contrôles) flottent dessus en verre fumé. Le panneau des\n  contrôles est replié au démarrage, le nombre d'alertes reste visible sur son onglet.\n- **Typographie et couleurs** : noms d'objets en Bodoni Moda, réglages en Hanken Grotesk (polices\n  intégrées, aussi sans connexion), graphite chaud et texte couleur papier ; le doré est réservé à la\n  marque, à la sélection et au bouton Exporter.\n- **Studio noir par défaut** pour les nouveaux projets (les projets enregistrés gardent leur studio).",
-  "pub_date": "2026-11-30T19:08:50.910Z",
+  "version": "0.11.1",
+  "notes": "- **Collerette** : la position verticale saisie au dixième est respectée (245,3 restait parfois\n  affiché 245,4 et la collerette se posait 0,05 mm à côté).\n- Première version signée par la compilation GitHub pour la mise à jour automatique.",
+  "pub_date": "2026-11-30T20:35:54.436Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0J3ZVdpMnBYOVRWV0VFd2t2WlM0T1VjNDB2Z3daZnZHV2xRTFNGNEVIQk5pMTVHTXpFQ3FoSFQ1dU9yajN3cnh0aDVXM3Q1aG41V2JRTDZYalI1cXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY1NzI4CWZpbGU6RWNyaW4uU3R1ZGlvXzAuMTEuMF94NjQtc2V0dXAuZXhlCkEvWmgxNC8wQXZDSGpPMWpTemJjcC9NMkFkMldFaEVuSG1hMmdyZUdicWphTWJzSHhaYzJCSU1zNVFTTUVldk4reVRsNndxVlVWWGJtVjdya2FqWUNRPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZKWGlWcTB2bWFPeTZIM25YbmpqdndUb3d4RERLQXVZZVJ4ZExoSE1xSU1mdzE0SG44Wm51UlFNTVljRXVIc0wwTjNwSDJ5ckJlVzM4ZDJOZTBYZEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcwOTE5CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4xCitJQm1nZ1oxS3EwdlZySmg4VDlEMHJraFRJdmI4WUhYZ0EzaGQzWVQvU3I4cngwbURzeC9wSkY1Wk01V0FaUFJtVjJpbURwWWFxYVRzdkl6NzlHZ0RBPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.11.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0J3ZVdpMnBYOVRWV0VFd2t2WlM0T1VjNDB2Z3daZnZHV2xRTFNGNEVIQk5pMTVHTXpFQ3FoSFQ1dU9yajN3cnh0aDVXM3Q1aG41V2JRTDZYalI1cXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY1NzI4CWZpbGU6RWNyaW4uU3R1ZGlvXzAuMTEuMF94NjQtc2V0dXAuZXhlCkEvWmgxNC8wQXZDSGpPMWpTemJjcC9NMkFkMldFaEVuSG1hMmdyZUdicWphTWJzSHhaYzJCSU1zNVFTTUVldk4reVRsNndxVlVWWGJtVjdya2FqWUNRPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZKWGlWcTB2bWFPeTZIM25YbmpqdndUb3d4RERLQXVZZVJ4ZExoSE1xSU1mdzE0SG44Wm51UlFNTVljRXVIc0wwTjNwSDJ5ckJlVzM4ZDJOZTBYZEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcwOTE5CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4xCitJQm1nZ1oxS3EwdlZySmg4VDlEMHJraFRJdmI4WUhYZ0EzaGQzWVQvU3I4cngwbURzeC9wSkY1Wk01V0FaUFJtVjJpbURwWWFxYVRzdkl6NzlHZ0RBPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.11.1_x64-setup.exe"
     }
   }
 }
