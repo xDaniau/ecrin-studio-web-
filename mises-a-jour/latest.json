@@ -1,15 +1,15 @@
 {
-  "version": "0.12.5",
-  "notes": "- **Plus de jour aux plis des rabats** quand le carton est épais : le rabat extérieur (couvercle,\n  fond) se pose sur l'arête des panneaux, les rabats en dessous se partagent son épaisseur, et le pli\n  de chaque rabat est raccordé à son panneau (imprimé de la couleur du pli). On ne voit plus\n  l'intérieur ni la bouteille par les coins, quelle que soit l'épaisseur.\n- **Découpes à jour** (Étui > Étui à plat) : les formes fermées tracées en coupe dans le carton\n  (fenêtre, trou du col du calage) peuvent être fermées si elles ne sont pas découpées sur l'étui réel.",
-  "pub_date": "2026-12-01T09:41:50.674Z",
+  "version": "0.12.6",
+  "notes": "- **Clés de licence et mode démonstration.** Le logiciel se protège par une clé signée, vérifiée\n  hors connexion (impossible d'en fabriquer sans la clé privée de l'éditeur). Sans clé valable, le\n  poste tourne en **démonstration** : conception et vue 3D libres, mais enregistrement, ouverture et\n  export désactivés, filigrane « Démo Écrin » sur la scène. Réglages ▸ **Licence** pour coller une\n  clé. Durée au choix par clé : définitive ou jusqu'à une date.\n- **Générateur de clés clients** (Réglages) réservé au titulaire d'une licence **éditeur** : la clé\n  privée se colle à l'usage et n'est jamais enregistrée.\n- **Code brouillé** à la compilation (page publique et `.exe`) pour protéger le travail.\n- **Contrat de licence d'utilisation** accepté au premier démarrage et relisible dans les Réglages.\n- Le **site public** ne propose plus que la démonstration ; la version complète s'ouvre sur une page\n  privée déverrouillable par clé.",
+  "pub_date": "2026-12-01T20:08:07.962Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0QvWElQVTBWMlppL3FIZ3ZlNjIzdk4rcHdwZ3MvZW0xeDBMajN3UE5RSk5vS1hpWG9RSHBJQVNTYy9yQU1QaW8wTzF5dnR1aWEvcUFnWXk5aVIxenc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE4MDg2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi41CndWK1RzZlFIM0g0U1Blclp5SEdPRDFvOVNueXlUaDRKOXVLb2p5UFMwM3NxazhPNnVadE5lR2d1M0JvT0NVWTY0M0RZL1BJQWpVMHBLdm93bGNHSUF3PT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0JNQ2VraEo2Q3VJUmlUblNwZFNGdklzOTJ0SkF3L3FmYjhOclBDeGpBRWtTdFB0WGllMmxGaGNydlhLQWdPczU3U1pyNmJTcVBBdzhJU3pWSnhXSnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU1NjMzCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi42Cko1dHV1d1oyT3FxV2l2cS9DdHBDamZKVzQyeEtIWEpJZlZDZVlsQ0daVmU3OXBaNUxQQnNzSHdiS3RkR085NlpYSGhRV2tMQVA3Uk52b0wwdnkvdkRnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.6_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0QvWElQVTBWMlppL3FIZ3ZlNjIzdk4rcHdwZ3MvZW0xeDBMajN3UE5RSk5vS1hpWG9RSHBJQVNTYy9yQU1QaW8wTzF5dnR1aWEvcUFnWXk5aVIxenc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE4MDg2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi41CndWK1RzZlFIM0g0U1Blclp5SEdPRDFvOVNueXlUaDRKOXVLb2p5UFMwM3NxazhPNnVadE5lR2d1M0JvT0NVWTY0M0RZL1BJQWpVMHBLdm93bGNHSUF3PT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0JNQ2VraEo2Q3VJUmlUblNwZFNGdklzOTJ0SkF3L3FmYjhOclBDeGpBRWtTdFB0WGllMmxGaGNydlhLQWdPczU3U1pyNmJTcVBBdzhJU3pWSnhXSnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU1NjMzCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi42Cko1dHV1d1oyT3FxV2l2cS9DdHBDamZKVzQyeEtIWEpJZlZDZVlsQ0daVmU3OXBaNUxQQnNzSHdiS3RkR085NlpYSGhRV2tMQVA3Uk52b0wwdnkvdkRnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.6_x64-setup.exe"
     }
   }
 }
