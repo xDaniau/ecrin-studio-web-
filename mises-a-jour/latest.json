@@ -1,15 +1,15 @@
 {
-  "version": "0.11.1",
-  "notes": "- **Collerette** : la position verticale saisie au dixième est respectée (245,3 restait parfois\n  affiché 245,4 et la collerette se posait 0,05 mm à côté).\n- Première version signée par la compilation GitHub pour la mise à jour automatique.",
-  "pub_date": "2026-11-30T20:35:54.436Z",
+  "version": "0.12.0",
+  "notes": "- **Réglages** (roue dentée de la barre d'outils, ou Ctrl+,) présentés comme ceux de l'iPhone :\n  - **thème clair** façon iPhone, **sombre** ou **automatique** (suit Windows) ;\n  - **couleur de l'interface** : nuancier (or, rose, rouge, orange, vert, menthe, bleu, violet,\n    marron, graphite) ou **roue chromatique** avec luminosité et code couleur ; la sélection dans la\n    vue 3D prend la même couleur ;\n  - reflet métallique (dorure) ou aplat, opacité des panneaux, coins droits à très ronds,\n    disposition vitrine ou classique, animations réduites ;\n  - studio de départ des nouveaux projets, mises à jour au démarrage, « Rechercher maintenant ».\n- Interrupteurs façon iPhone dans tout le logiciel. Réglages gardés sur le poste.",
+  "pub_date": "2026-12-01T04:45:13.388Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZKWGlWcTB2bWFPeTZIM25YbmpqdndUb3d4RERLQXVZZVJ4ZExoSE1xSU1mdzE0SG44Wm51UlFNTVljRXVIc0wwTjNwSDJ5ckJlVzM4ZDJOZTBYZEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcwOTE5CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4xCitJQm1nZ1oxS3EwdlZySmg4VDlEMHJraFRJdmI4WUhYZ0EzaGQzWVQvU3I4cngwbURzeC9wSkY1Wk01V0FaUFJtVjJpbURwWWFxYVRzdkl6NzlHZ0RBPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.11.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZGemVvdHVERmNDTWRKZ28zYzFVVFZSUVBJQ0JIL0QrRzhkbEJ2ZWxXdDlaMVRSWW9ScyszTHpZcjhCMmpCdjREUTdKb3pGOVVMZVlPdTcyUldlakFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAwMjcxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCjBWQnRyOUoxVkFOMGZWaDhydklmMHZISTlqdXRUUjYyOHBaN2FJQlFKZVpPdDVNMHNxeHhZSGxLV2srWHNCU1lsckU4cm5xaFh4Z3hqM3ZDdmpwTURnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZKWGlWcTB2bWFPeTZIM25YbmpqdndUb3d4RERLQXVZZVJ4ZExoSE1xSU1mdzE0SG44Wm51UlFNTVljRXVIc0wwTjNwSDJ5ckJlVzM4ZDJOZTBYZEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcwOTE5CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4xCitJQm1nZ1oxS3EwdlZySmg4VDlEMHJraFRJdmI4WUhYZ0EzaGQzWVQvU3I4cngwbURzeC9wSkY1Wk01V0FaUFJtVjJpbURwWWFxYVRzdkl6NzlHZ0RBPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.11.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZGemVvdHVERmNDTWRKZ28zYzFVVFZSUVBJQ0JIL0QrRzhkbEJ2ZWxXdDlaMVRSWW9ScyszTHpZcjhCMmpCdjREUTdKb3pGOVVMZVlPdTcyUldlakFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTAwMjcxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4wCjBWQnRyOUoxVkFOMGZWaDhydklmMHZISTlqdXRUUjYyOHBaN2FJQlFKZVpPdDVNMHNxeHhZSGxLV2srWHNCU1lsckU4cm5xaFh4Z3hqM3ZDdmpwTURnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.0_x64-setup.exe"
     }
   }
 }
