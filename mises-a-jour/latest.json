@@ -1,15 +1,15 @@
 {
-  "version": "0.12.1",
-  "notes": "- **Bouton « Importer »** (et glisser-déposer sur la vue) : chaque fichier va à sa place.\n  - PDF ou AI d'imprimeur : étui à plat, collerette ou étiquette, d'après le nom du fichier\n    (Etui-…, C-…, E-…, « collerette », « contre-étiquette »…), sinon d'après l'élément\n    sélectionné ; sans indice, le logiciel demande où le poser.\n  - Image PNG, JPG, WEBP ou SVG : posée sur l'élément sélectionné, comme avant (sauf une image\n    nommée comme un étui à plat ou un fichier d'impression).",
-  "pub_date": "2026-12-01T06:49:02.770Z",
+  "version": "0.12.2",
+  "notes": "- **Textes imprimés de l'étui plus nets** (petits textes, QR codes) : chaque morceau de carton a sa\n  propre texture, découpée dans le fichier à la résolution choisie (Projet et scène > Textures :\n  Standard ≈ 10 px/mm, Haute jusqu'à la résolution du fichier), au lieu d'une seule image pour toute\n  la feuille (≈ 6 px/mm). Les étuis sont désormais lus à 300 dpi. Concerne les PDF dont le tracé est\n  sur son propre calque ; sur téléphone, la taille des images reste bornée par le navigateur.",
+  "pub_date": "2026-12-01T07:37:25.141Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0k4aXkwdU8rVEE3akdnMC9QNk5GTys2VG1ma0Ztc3loVGxrZThGL2ZKL3U3bVI1NXA5OTJKRUtDNlZPS09kZ0syMnVXVjQvQXh5elFKVGphd3duSFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA3NTc0CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4xCk1GL2tmVU04dHJwYjV4cTdtNXAwdHkrcjFBbTRPenZqNlBja2R5cHR3NTQ1UGtQRkI2SjRMcktKMHhwTDkwVWJUVTU3RVl3ME1aYlZmSElLQkVsd0JRPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ1BpTjc1b3FIQlg5anF6ZEVUQXhEK0l1Z0x3aldsSDFpbUlOMmRpMzJPREpwNDRac0RPVHRsQXVsUzA5Uks2STA0bm90dm1JQUdzNmNpcDUwdENFNUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEwNjEyCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4yCkd2Q3JNM0ZZaE9xdE8zSDJLUWV4SUpJQjk2WjVaMk96VjY3WVZLamx0YlJYU21NN1VJOExOZE14Y2VDNjJXTXhENVFsUEVNbml6YURVUTB1N2xydURBPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0k4aXkwdU8rVEE3akdnMC9QNk5GTys2VG1ma0Ztc3loVGxrZThGL2ZKL3U3bVI1NXA5OTJKRUtDNlZPS09kZ0syMnVXVjQvQXh5elFKVGphd3duSFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA3NTc0CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4xCk1GL2tmVU04dHJwYjV4cTdtNXAwdHkrcjFBbTRPenZqNlBja2R5cHR3NTQ1UGtQRkI2SjRMcktKMHhwTDkwVWJUVTU3RVl3ME1aYlZmSElLQkVsd0JRPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ1BpTjc1b3FIQlg5anF6ZEVUQXhEK0l1Z0x3aldsSDFpbUlOMmRpMzJPREpwNDRac0RPVHRsQXVsUzA5Uks2STA0bm90dm1JQUdzNmNpcDUwdENFNUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEwNjEyCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4yCkd2Q3JNM0ZZaE9xdE8zSDJLUWV4SUpJQjk2WjVaMk96VjY3WVZLamx0YlJYU21NN1VJOExOZE14Y2VDNjJXTXhENVFsUEVNbml6YURVUTB1N2xydURBPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.2_x64-setup.exe"
     }
   }
 }
