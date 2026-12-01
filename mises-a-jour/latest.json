@@ -1,15 +1,15 @@
 {
-  "version": "0.12.2",
-  "notes": "- **Textes imprimés de l'étui plus nets** (petits textes, QR codes) : chaque morceau de carton a sa\n  propre texture, découpée dans le fichier à la résolution choisie (Projet et scène > Textures :\n  Standard ≈ 10 px/mm, Haute jusqu'à la résolution du fichier), au lieu d'une seule image pour toute\n  la feuille (≈ 6 px/mm). Les étuis sont désormais lus à 300 dpi. Concerne les PDF dont le tracé est\n  sur son propre calque ; sur téléphone, la taille des images reste bornée par le navigateur.",
-  "pub_date": "2026-12-01T07:37:25.141Z",
+  "version": "0.12.3",
+  "notes": "- **Épaisseur réelle du carton des étuis à plat** : chaque morceau est un carton épais (face\n  extérieure, face intérieure en retrait, tranche visible sur les bords coupés). Les rabats repliés\n  s'empilent d'une épaisseur chacun, la bande de calage se place contre la paroi : plus de jours ni\n  de faces qui se chevauchent aux pliures.\n- **Grammage du carton** (Étui > Dimensions) : l'épaisseur en est déduite (carton compact\n  ≈ 1,2 cm³/g : 750 g/m² ≈ 0,9 mm), modifiable avec la valeur de la fiche du fournisseur.\n  Étui importé : 500 g/m² (≈ 0,6 mm) par défaut.",
+  "pub_date": "2026-12-01T08:19:46.701Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ1BpTjc1b3FIQlg5anF6ZEVUQXhEK0l1Z0x3aldsSDFpbUlOMmRpMzJPREpwNDRac0RPVHRsQXVsUzA5Uks2STA0bm90dm1JQUdzNmNpcDUwdENFNUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEwNjEyCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4yCkd2Q3JNM0ZZaE9xdE8zSDJLUWV4SUpJQjk2WjVaMk96VjY3WVZLamx0YlJYU21NN1VJOExOZE14Y2VDNjJXTXhENVFsUEVNbml6YURVUTB1N2xydURBPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0I2d3h2NVdzRG9COWg0SjlSNDV1dk5GbmVjLzAwVXg4NHU2UU1GNHFYUnNSYldvRDRRaG1jdU0zdzV6b25mdGVwS3E0MkJHTEdQaHhLOE9pbjAydlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEzMTU2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4zCmVhWHVDaklybHEvK3RyKzJMVldnK25hQXk1YWs3ZEZHTXRpWkJvdUg2QmsrQTdZa2t3UkxxVmRZVzNnSUcrMDJLTFUwNUVsWFRVZ0kwN091NEhhWEFnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.3_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ1BpTjc1b3FIQlg5anF6ZEVUQXhEK0l1Z0x3aldsSDFpbUlOMmRpMzJPREpwNDRac0RPVHRsQXVsUzA5Uks2STA0bm90dm1JQUdzNmNpcDUwdENFNUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEwNjEyCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4yCkd2Q3JNM0ZZaE9xdE8zSDJLUWV4SUpJQjk2WjVaMk96VjY3WVZLamx0YlJYU21NN1VJOExOZE14Y2VDNjJXTXhENVFsUEVNbml6YURVUTB1N2xydURBPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0I2d3h2NVdzRG9COWg0SjlSNDV1dk5GbmVjLzAwVXg4NHU2UU1GNHFYUnNSYldvRDRRaG1jdU0zdzV6b25mdGVwS3E0MkJHTEdQaHhLOE9pbjAydlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTEzMTU2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi4zCmVhWHVDaklybHEvK3RyKzJMVldnK25hQXk1YWs3ZEZHTXRpWkJvdUg2QmsrQTdZa2t3UkxxVmRZVzNnSUcrMDJLTFUwNUVsWFRVZ0kwN091NEhhWEFnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.3_x64-setup.exe"
     }
   }
 }
