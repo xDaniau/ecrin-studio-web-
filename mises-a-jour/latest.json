@@ -1,15 +1,15 @@
 {
-  "version": "0.12.6",
-  "notes": "- **Clés de licence et mode démonstration.** Le logiciel se protège par une clé signée, vérifiée\n  hors connexion (impossible d'en fabriquer sans la clé privée de l'éditeur). Sans clé valable, le\n  poste tourne en **démonstration** : conception et vue 3D libres, mais enregistrement, ouverture et\n  export désactivés, filigrane « Démo Écrin » sur la scène. Réglages ▸ **Licence** pour coller une\n  clé. Durée au choix par clé : définitive ou jusqu'à une date.\n- **Générateur de clés clients** (Réglages) réservé au titulaire d'une licence **éditeur** : la clé\n  privée se colle à l'usage et n'est jamais enregistrée.\n- **Code brouillé** à la compilation (page publique et `.exe`) pour protéger le travail.\n- **Contrat de licence d'utilisation** accepté au premier démarrage et relisible dans les Réglages.\n- Le **site public** ne propose plus que la démonstration ; la version complète s'ouvre sur une page\n  privée déverrouillable par clé.",
-  "pub_date": "2026-12-01T20:08:07.962Z",
+  "version": "0.12.7",
+  "notes": "- **Correctif** : en 0.12.6, le brouillage du code appliqué à la version `.exe` empêchait le\n  chargement des modules de l'application empaquetée — la **vue 3D ne démarrait plus** et la\n  **vérification des mises à jour** échouait (« Unexpected token '<' »). Le brouillage est retiré de\n  la version de bureau (son code n'est pas exposé publiquement) ; il reste en place sur la **page web\n  publique** (démonstration), qui n'était pas touchée.\n- Une version 0.12.6 déjà installée ne peut pas se mettre à jour seule (sa vérification est cassée) :\n  réinstaller **une fois** l'installateur 0.12.7 à la main ; l'auto-mise à jour repart ensuite.",
+  "pub_date": "2026-12-01T20:52:41.133Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0JNQ2VraEo2Q3VJUmlUblNwZFNGdklzOTJ0SkF3L3FmYjhOclBDeGpBRWtTdFB0WGllMmxGaGNydlhLQWdPczU3U1pyNmJTcVBBdzhJU3pWSnhXSnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU1NjMzCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi42Cko1dHV1d1oyT3FxV2l2cS9DdHBDamZKVzQyeEtIWEpJZlZDZVlsQ0daVmU3OXBaNUxQQnNzSHdiS3RkR085NlpYSGhRV2tMQVA3Uk52b0wwdnkvdkRnPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0FjcGxuT0V5REtYRDZXYWxLN0NvS05vUmxONktjS1BSTzdMbHFpRXRqWktLQktiTTdjd0h6N1ZmamZ3clVtMlR6ZTlFK1RFYTVRc1VqU1piQUd6MUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU4MzIxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi43CndnWFNhZHBPcXdYeDVla0xoanJxaW10NEM0RjluNlFNQU9vYlN6aEM2a25NSFNkclM0SWZLdUFweHNJMEhCTkJNQjAwNnhhcDlHQlpnYm9qcUxGVUJBPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.7_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0JNQ2VraEo2Q3VJUmlUblNwZFNGdklzOTJ0SkF3L3FmYjhOclBDeGpBRWtTdFB0WGllMmxGaGNydlhLQWdPczU3U1pyNmJTcVBBdzhJU3pWSnhXSnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU1NjMzCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi42Cko1dHV1d1oyT3FxV2l2cS9DdHBDamZKVzQyeEtIWEpJZlZDZVlsQ0daVmU3OXBaNUxQQnNzSHdiS3RkR085NlpYSGhRV2tMQVA3Uk52b0wwdnkvdkRnPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0FjcGxuT0V5REtYRDZXYWxLN0NvS05vUmxONktjS1BSTzdMbHFpRXRqWktLQktiTTdjd0h6N1ZmamZ3clVtMlR6ZTlFK1RFYTVRc1VqU1piQUd6MUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU4MzIxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi43CndnWFNhZHBPcXdYeDVla0xoanJxaW10NEM0RjluNlFNQU9vYlN6aEM2a25NSFNkclM0SWZLdUFweHNJMEhCTkJNQjAwNnhhcDlHQlpnYm9qcUxGVUJBPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.7_x64-setup.exe"
     }
   }
 }
