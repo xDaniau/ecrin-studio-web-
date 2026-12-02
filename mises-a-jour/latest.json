@@ -1,15 +1,15 @@
 {
-  "version": "0.12.7",
-  "notes": "- **Correctif** : en 0.12.6, le brouillage du code appliqué à la version `.exe` empêchait le\n  chargement des modules de l'application empaquetée — la **vue 3D ne démarrait plus** et la\n  **vérification des mises à jour** échouait (« Unexpected token '<' »). Le brouillage est retiré de\n  la version de bureau (son code n'est pas exposé publiquement) ; il reste en place sur la **page web\n  publique** (démonstration), qui n'était pas touchée.\n- Une version 0.12.6 déjà installée ne peut pas se mettre à jour seule (sa vérification est cassée) :\n  réinstaller **une fois** l'installateur 0.12.7 à la main ; l'auto-mise à jour repart ensuite.",
-  "pub_date": "2026-12-01T20:52:41.133Z",
+  "version": "0.12.8",
+  "notes": "- **Comparateur de projets.** Bouton « Comparer » : affiche plusieurs projets en 3D côte à côte sur une\n  même page (jusqu'à 4), pour confronter par exemple deux ou trois étuis et choisir. Chaque vue tourne\n  indépendamment ; on ajoute des projets depuis des fichiers `.ecrin`.\n- **Visionneuse 3D partageable.** Dans Exporter : « Enregistrer la visionneuse… » produit un fichier\n  `.html` autonome à envoyer au client. Il ouvre la 3D dans n'importe quel navigateur, la fait tourner,\n  sans rien installer — en lecture seule et **hors ligne** (Three.js inclus dans le fichier).\n- Les deux fonctions sont réservées à la version complète (désactivées en démonstration).\n- Filigrane de démonstration rendu plus discret.",
+  "pub_date": "2026-12-02T08:30:35.141Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0FjcGxuT0V5REtYRDZXYWxLN0NvS05vUmxONktjS1BSTzdMbHFpRXRqWktLQktiTTdjd0h6N1ZmamZ3clVtMlR6ZTlFK1RFYTVRc1VqU1piQUd6MUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU4MzIxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi43CndnWFNhZHBPcXdYeDVla0xoanJxaW10NEM0RjluNlFNQU9vYlN6aEM2a25NSFNkclM0SWZLdUFweHNJMEhCTkJNQjAwNnhhcDlHQlpnYm9qcUxGVUJBPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0JPSGt1cmtkMDdOSFhYSVhINms1eXdMVUs2QlJ3amVhTU43Yi9uL3VVSkcwNTFhRmZsKzNwWkd1SFFuaU9BU01WSEtTd283QmtwRFJZdEpSOFFEVWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAwMjA1CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi44CnZtZFFtNjh6U2JxOFJwMGxIbTF2Q1pjdzVlNTlvYnlTaUphcUVvYk5Sc2d4SFY5S2diY2x0azZqZUtsNU9nSDFvWEducVpvOFByYk1KYUU1R2tjaUJnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.8_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0FjcGxuT0V5REtYRDZXYWxLN0NvS05vUmxONktjS1BSTzdMbHFpRXRqWktLQktiTTdjd0h6N1ZmamZ3clVtMlR6ZTlFK1RFYTVRc1VqU1piQUd6MUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU4MzIxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi43CndnWFNhZHBPcXdYeDVla0xoanJxaW10NEM0RjluNlFNQU9vYlN6aEM2a25NSFNkclM0SWZLdUFweHNJMEhCTkJNQjAwNnhhcDlHQlpnYm9qcUxGVUJBPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0JPSGt1cmtkMDdOSFhYSVhINms1eXdMVUs2QlJ3amVhTU43Yi9uL3VVSkcwNTFhRmZsKzNwWkd1SFFuaU9BU01WSEtTd283QmtwRFJZdEpSOFFEVWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAwMjA1CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi44CnZtZFFtNjh6U2JxOFJwMGxIbTF2Q1pjdzVlNTlvYnlTaUphcUVvYk5Sc2d4SFY5S2diY2x0azZqZUtsNU9nSDFvWEducVpvOFByYk1KYUU1R2tjaUJnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.8_x64-setup.exe"
     }
   }
 }
