@@ -1,15 +1,15 @@
 {
-  "version": "0.12.9",
-  "notes": "- **Pipette des finitions corrigée.** La pipette qui ne répondait pas (elle dépendait d'une fonction du\n  navigateur absente ou bridée dans la fenêtre du logiciel) est remplacée par une **pipette intégrée** :\n  « Pipette sur le visuel » affiche le visuel et on clique directement la couleur de la finition à\n  prélever — fiable partout. La pipette « à l'écran » reste proposée en complément quand elle est\n  disponible, et prévient désormais clairement si elle ne l'est pas.",
-  "pub_date": "2026-12-02T17:59:55.368Z",
+  "version": "0.12.10",
+  "notes": "- **Pipette des finitions, vraiment précise.** Le visuel s'affiche en grand, avec **zoom à la molette**\n  (centré sur le curseur), **déplacement en glissant** et bouton « Ajuster ». Une **loupe** grossit les\n  pixels visés et montre la couleur qui sera prise. La couleur est relevée sur le visuel **en pleine\n  résolution** — la teinte dominante autour du point visé, et non un pixel isolé d'une image réduite —\n  ce qui évite les teintes fausses sur les bords adoucis et le bruit des JPEG. Idéal pour viser un filet\n  doré ou un petit texte sur un étui.",
+  "pub_date": "2026-12-02T18:40:25.443Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ1BxRTV4WnlkcjFFZVlvd0R5OWdBc1ovOXNvNUoxQTZUZW5ZRWdWYzVWWUZ3N2JpOGV0VWdpZ0hENDIvKy9hUERYVkE3b1JmYnlmdC92VlpVUXNLSmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0MzY2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi45CldzUTZhdGVZYXo0TXlkNkRiWGtrY01jd0JlK3hCS0hubGpWZzJWNktJRUowd2M1NUJBWDJpQUZtUUlDd1pVRnVkSzJ4TUNEQkFtaGtVdkI4Y0tZZUR3PT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0V3Sm9hakZGcTJtU3g2eitua2JaaGNiamtJT1ZNbkNMaENDNWRqejdHZTlzdWQ1Sk9qcDNmbmpDTUVseFNGMG0vYXNJZ0t5Z0hBd1R5SWFDcTNMS2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM2NzkyCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTAKTHJESEhFc3ZHRUZtWXpXenJmYzhtUnViV3BzeWNlRHZFNkw3REdzTXF0VWtyalUrbzM5UG5seHI3YkJkYTNTZU1IQS9VMUtnQXgwRXZEVE10ankrRFE9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.10_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ1BxRTV4WnlkcjFFZVlvd0R5OWdBc1ovOXNvNUoxQTZUZW5ZRWdWYzVWWUZ3N2JpOGV0VWdpZ0hENDIvKy9hUERYVkE3b1JmYnlmdC92VlpVUXNLSmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0MzY2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi45CldzUTZhdGVZYXo0TXlkNkRiWGtrY01jd0JlK3hCS0hubGpWZzJWNktJRUowd2M1NUJBWDJpQUZtUUlDd1pVRnVkSzJ4TUNEQkFtaGtVdkI4Y0tZZUR3PT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0V3Sm9hakZGcTJtU3g2eitua2JaaGNiamtJT1ZNbkNMaENDNWRqejdHZTlzdWQ1Sk9qcDNmbmpDTUVseFNGMG0vYXNJZ0t5Z0hBd1R5SWFDcTNMS2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM2NzkyCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTAKTHJESEhFc3ZHRUZtWXpXenJmYzhtUnViV3BzeWNlRHZFNkw3REdzTXF0VWtyalUrbzM5UG5seHI3YkJkYTNTZU1IQS9VMUtnQXgwRXZEVE10ankrRFE9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.10_x64-setup.exe"
     }
   }
 }
