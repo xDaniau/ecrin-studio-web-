@@ -1,15 +1,15 @@
 {
-  "version": "0.12.8",
-  "notes": "- **Comparateur de projets.** Bouton « Comparer » : affiche plusieurs projets en 3D côte à côte sur une\n  même page (jusqu'à 4), pour confronter par exemple deux ou trois étuis et choisir. Chaque vue tourne\n  indépendamment ; on ajoute des projets depuis des fichiers `.ecrin`.\n- **Visionneuse 3D partageable.** Dans Exporter : « Enregistrer la visionneuse… » produit un fichier\n  `.html` autonome à envoyer au client. Il ouvre la 3D dans n'importe quel navigateur, la fait tourner,\n  sans rien installer — en lecture seule et **hors ligne** (Three.js inclus dans le fichier).\n- Les deux fonctions sont réservées à la version complète (désactivées en démonstration).\n- Filigrane de démonstration rendu plus discret.",
-  "pub_date": "2026-12-02T08:30:35.141Z",
+  "version": "0.12.9",
+  "notes": "- **Pipette des finitions corrigée.** La pipette qui ne répondait pas (elle dépendait d'une fonction du\n  navigateur absente ou bridée dans la fenêtre du logiciel) est remplacée par une **pipette intégrée** :\n  « Pipette sur le visuel » affiche le visuel et on clique directement la couleur de la finition à\n  prélever — fiable partout. La pipette « à l'écran » reste proposée en complément quand elle est\n  disponible, et prévient désormais clairement si elle ne l'est pas.",
+  "pub_date": "2026-12-02T17:59:55.368Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0JPSGt1cmtkMDdOSFhYSVhINms1eXdMVUs2QlJ3amVhTU43Yi9uL3VVSkcwNTFhRmZsKzNwWkd1SFFuaU9BU01WSEtTd283QmtwRFJZdEpSOFFEVWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAwMjA1CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi44CnZtZFFtNjh6U2JxOFJwMGxIbTF2Q1pjdzVlNTlvYnlTaUphcUVvYk5Sc2d4SFY5S2diY2x0azZqZUtsNU9nSDFvWEducVpvOFByYk1KYUU1R2tjaUJnPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ1BxRTV4WnlkcjFFZVlvd0R5OWdBc1ovOXNvNUoxQTZUZW5ZRWdWYzVWWUZ3N2JpOGV0VWdpZ0hENDIvKy9hUERYVkE3b1JmYnlmdC92VlpVUXNLSmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0MzY2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi45CldzUTZhdGVZYXo0TXlkNkRiWGtrY01jd0JlK3hCS0hubGpWZzJWNktJRUowd2M1NUJBWDJpQUZtUUlDd1pVRnVkSzJ4TUNEQkFtaGtVdkI4Y0tZZUR3PT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.9_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0JPSGt1cmtkMDdOSFhYSVhINms1eXdMVUs2QlJ3amVhTU43Yi9uL3VVSkcwNTFhRmZsKzNwWkd1SFFuaU9BU01WSEtTd283QmtwRFJZdEpSOFFEVWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAwMjA1CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi44CnZtZFFtNjh6U2JxOFJwMGxIbTF2Q1pjdzVlNTlvYnlTaUphcUVvYk5Sc2d4SFY5S2diY2x0azZqZUtsNU9nSDFvWEducVpvOFByYk1KYUU1R2tjaUJnPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ1BxRTV4WnlkcjFFZVlvd0R5OWdBc1ovOXNvNUoxQTZUZW5ZRWdWYzVWWUZ3N2JpOGV0VWdpZ0hENDIvKy9hUERYVkE3b1JmYnlmdC92VlpVUXNLSmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0MzY2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMi45CldzUTZhdGVZYXo0TXlkNkRiWGtrY01jd0JlK3hCS0hubGpWZzJWNktJRUowd2M1NUJBWDJpQUZtUUlDd1pVRnVkSzJ4TUNEQkFtaGtVdkI4Y0tZZUR3PT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.9_x64-setup.exe"
     }
   }
 }
