@@ -1,15 +1,15 @@
 {
-  "version": "0.12.10",
-  "notes": "- **Pipette des finitions, vraiment précise.** Le visuel s'affiche en grand, avec **zoom à la molette**\n  (centré sur le curseur), **déplacement en glissant** et bouton « Ajuster ». Une **loupe** grossit les\n  pixels visés et montre la couleur qui sera prise. La couleur est relevée sur le visuel **en pleine\n  résolution** — la teinte dominante autour du point visé, et non un pixel isolé d'une image réduite —\n  ce qui évite les teintes fausses sur les bords adoucis et le bruit des JPEG. Idéal pour viser un filet\n  doré ou un petit texte sur un étui.",
-  "pub_date": "2026-12-02T18:40:25.443Z",
+  "version": "0.12.11",
+  "notes": "- **Fond automatique des étuis** : le pli en biais des rabats du fond (rabats à mentions de la face et du\n  dos) est lu sur le tracé. La partie au-delà de ce pli passe par-dessus l'autre rabat, comme sur l'étui\n  réel ; les rabats d'emboîtement (zone de colle hachurée) restent dedans. Le fond montre toutes ses\n  mentions (texte légal, Triman, blocs IT/ES, mention éco). Réimporter le PDF de l'étui à plat pour en\n  profiter (les projets déjà enregistrés n'ont pas le pli en biais).",
+  "pub_date": "2026-12-02T19:39:41.124Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0V3Sm9hakZGcTJtU3g2eitua2JaaGNiamtJT1ZNbkNMaENDNWRqejdHZTlzdWQ1Sk9qcDNmbmpDTUVseFNGMG0vYXNJZ0t5Z0hBd1R5SWFDcTNMS2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM2NzkyCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTAKTHJESEhFc3ZHRUZtWXpXenJmYzhtUnViV3BzeWNlRHZFNkw3REdzTXF0VWtyalUrbzM5UG5seHI3YkJkYTNTZU1IQS9VMUtnQXgwRXZEVE10ankrRFE9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0lrNVByem95SzY2Y1lwOGIrN1R2TEpKMlh0Mk1UNFY5TDQvV2ZLNDh5KzA4SWJsdFVwZXlQV2JUK2tORmNFc3JMOTZWdFJORHVtSklneGZGZzg1V3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQwMzUxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTEKSDdmd3haQkhnWGRhZnRPcG80b0ppeWhaY25xSk45WFF1Q3MvRVlETTZ6cVRoa3BxazZScnoyYnVLYlM4ejVINDZiNTRaQnhvUzFkRTQrWWlIRThZRFE9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.11_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0V3Sm9hakZGcTJtU3g2eitua2JaaGNiamtJT1ZNbkNMaENDNWRqejdHZTlzdWQ1Sk9qcDNmbmpDTUVseFNGMG0vYXNJZ0t5Z0hBd1R5SWFDcTNMS2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM2NzkyCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTAKTHJESEhFc3ZHRUZtWXpXenJmYzhtUnViV3BzeWNlRHZFNkw3REdzTXF0VWtyalUrbzM5UG5seHI3YkJkYTNTZU1IQS9VMUtnQXgwRXZEVE10ankrRFE9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0lrNVByem95SzY2Y1lwOGIrN1R2TEpKMlh0Mk1UNFY5TDQvV2ZLNDh5KzA4SWJsdFVwZXlQV2JUK2tORmNFc3JMOTZWdFJORHVtSklneGZGZzg1V3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQwMzUxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTEKSDdmd3haQkhnWGRhZnRPcG80b0ppeWhaY25xSk45WFF1Q3MvRVlETTZ6cVRoa3BxazZScnoyYnVLYlM4ejVINDZiNTRaQnhvUzFkRTQrWWlIRThZRFE9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.11_x64-setup.exe"
     }
   }
 }
