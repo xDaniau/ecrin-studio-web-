@@ -1,15 +1,15 @@
 {
-  "version": "0.12.11",
-  "notes": "- **Fond automatique des étuis** : le pli en biais des rabats du fond (rabats à mentions de la face et du\n  dos) est lu sur le tracé. La partie au-delà de ce pli passe par-dessus l'autre rabat, comme sur l'étui\n  réel ; les rabats d'emboîtement (zone de colle hachurée) restent dedans. Le fond montre toutes ses\n  mentions (texte légal, Triman, blocs IT/ES, mention éco). Réimporter le PDF de l'étui à plat pour en\n  profiter (les projets déjà enregistrés n'ont pas le pli en biais).",
-  "pub_date": "2026-12-02T19:39:41.124Z",
+  "version": "0.12.12",
+  "notes": "- **Fond automatique, pour tous les tracés** : le pli en biais est reconnu quelle que soit sa couleur,\n  en trait plein, en tirets espacés ou en coupe-rainage (alternance de couleurs), même s'il commence\n  après un cran près du coin. Un trait n'est retenu que s'il part d'un coin de la charnière, avec du\n  carton et le même fond des deux côtés (ni bord de coupe en biais, ni limite entre deux aplats).\n  Réimporter l'étui à plat pour en profiter.",
+  "pub_date": "2026-12-02T20:19:43.853Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0lrNVByem95SzY2Y1lwOGIrN1R2TEpKMlh0Mk1UNFY5TDQvV2ZLNDh5KzA4SWJsdFVwZXlQV2JUK2tORmNFc3JMOTZWdFJORHVtSklneGZGZzg1V3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQwMzUxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTEKSDdmd3haQkhnWGRhZnRPcG80b0ppeWhaY25xSk45WFF1Q3MvRVlETTZ6cVRoa3BxazZScnoyYnVLYlM4ejVINDZiNTRaQnhvUzFkRTQrWWlIRThZRFE9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0x1dVlxbmt4MzdzL29YTUZtZDNxYmtIYXg0b0c3VzI1VHg1YnBlN2tueEtFK2h6ZGUwdi9Bci8yemUzNXc5ZWhHYUlXOTVWQnhLTm93M2VZb2p1QVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQyNzYwCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTIKZjZYanpRZUxNM3Mrano5aHUwYmphamxlZ2J1UkJjSnd6c1QyN29nZFVMYWdaZEYyOG0xYkZxNFJ0QXRmTlI3clRla0FxZC9Ob1JnOHNnUVB4UGV6QVE9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.12_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0lrNVByem95SzY2Y1lwOGIrN1R2TEpKMlh0Mk1UNFY5TDQvV2ZLNDh5KzA4SWJsdFVwZXlQV2JUK2tORmNFc3JMOTZWdFJORHVtSklneGZGZzg1V3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQwMzUxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTEKSDdmd3haQkhnWGRhZnRPcG80b0ppeWhaY25xSk45WFF1Q3MvRVlETTZ6cVRoa3BxazZScnoyYnVLYlM4ejVINDZiNTRaQnhvUzFkRTQrWWlIRThZRFE9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0x1dVlxbmt4MzdzL29YTUZtZDNxYmtIYXg0b0c3VzI1VHg1YnBlN2tueEtFK2h6ZGUwdi9Bci8yemUzNXc5ZWhHYUlXOTVWQnhLTm93M2VZb2p1QVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQyNzYwCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTIKZjZYanpRZUxNM3Mrano5aHUwYmphamxlZ2J1UkJjSnd6c1QyN29nZFVMYWdaZEYyOG0xYkZxNFJ0QXRmTlI3clRla0FxZC9Ob1JnOHNnUVB4UGV6QVE9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.12_x64-setup.exe"
     }
   }
 }
