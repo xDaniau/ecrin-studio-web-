@@ -1,15 +1,15 @@
 {
-  "version": "0.12.13",
-  "notes": "- **« Zone non visible » masquée** : ce ton du nuancier (zones recouvertes une fois l'étui monté) est\n  retiré de l'aperçu comme le vernis de protection, dans tout PDF d'imprimeur (étui, étiquette,\n  collerette). Seul sur un calque, ce calque est masqué ; mêlé au graphisme, il est effacé du visuel et\n  remplacé par le fond qui l'entoure (carton imprimé plutôt que blanc), sans toucher aux filets du tracé.",
-  "pub_date": "2026-12-02T20:58:07.987Z",
+  "version": "0.12.14",
+  "notes": "- **Interface retouchée** : dorure réservée au logo et aux boutons principaux ; sélection, onglet actif\r\n  et interrupteurs en or uni ; petits textes plus contrastés dans les deux thèmes ; espacements réguliers\r\n  et libellés qui ne sont plus coupés.\r\n- **Téléphone** : « Exporter » reste visible pendant que la barre d'outils défile.\r\n- **Démonstration** : filigrane en toutes lettres sur toute la scène, sans bandes en travers du rendu.",
+  "pub_date": "2026-12-03T19:52:46.549Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0QzSDNrNkdwU2FySityUlpHRUtMZVNTV1NibDZJbGhQc3BFTXd0TWlKcCtIRG81UlNTa1pWdlJIbFhTTnVlUFc0b1pOOG40b1F5MEpOT3RPcFlSYmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ1MDY0CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTMKd2J2WFVFZU1sUXA0by92bXZXUmszQ2Q3Y3YxNEwrUExtM3BXelZtWXVEVEd0cjFaUWliREh5aXhIVnZCT3NtV3BYK1NMeWxxeGE0MjlhUjc0d2thRGc9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZacnVJTFc2NWkwRS9QQjRncmF3TzV4Ykc2RWRxdjNOS1d1cUxSN1dndU80REZLejJ2blVXUlpLMnRwbGorNkdpYU1vM3FhYmZoWURRMVhINUhBa3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIwODc0CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTQKUmtZU3plRm95SjdWQzBuM1NleWxqZVZTQmFPTFBmZFczcjBRV0dWMTY4VHE4RDJUMVNacTJTSXJIRmNwTGVGeWV2UStyNEhMNzFkODV6OEdRenhNQ3c9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.14_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0QzSDNrNkdwU2FySityUlpHRUtMZVNTV1NibDZJbGhQc3BFTXd0TWlKcCtIRG81UlNTa1pWdlJIbFhTTnVlUFc0b1pOOG40b1F5MEpOT3RPcFlSYmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ1MDY0CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTMKd2J2WFVFZU1sUXA0by92bXZXUmszQ2Q3Y3YxNEwrUExtM3BXelZtWXVEVEd0cjFaUWliREh5aXhIVnZCT3NtV3BYK1NMeWxxeGE0MjlhUjc0d2thRGc9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZacnVJTFc2NWkwRS9QQjRncmF3TzV4Ykc2RWRxdjNOS1d1cUxSN1dndU80REZLejJ2blVXUlpLMnRwbGorNkdpYU1vM3FhYmZoWURRMVhINUhBa3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIwODc0CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTQKUmtZU3plRm95SjdWQzBuM1NleWxqZVZTQmFPTFBmZFczcjBRV0dWMTY4VHE4RDJUMVNacTJTSXJIRmNwTGVGeWV2UStyNEhMNzFkODV6OEdRenhNQ3c9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.14_x64-setup.exe"
     }
   }
 }
