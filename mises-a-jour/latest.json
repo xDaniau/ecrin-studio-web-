@@ -1,15 +1,15 @@
 {
-  "version": "0.12.14",
-  "notes": "- **Interface retouchée** : dorure réservée au logo et aux boutons principaux ; sélection, onglet actif\r\n  et interrupteurs en or uni ; petits textes plus contrastés dans les deux thèmes ; espacements réguliers\r\n  et libellés qui ne sont plus coupés.\r\n- **Téléphone** : « Exporter » reste visible pendant que la barre d'outils défile.\r\n- **Démonstration** : filigrane en toutes lettres sur toute la scène, sans bandes en travers du rendu.",
-  "pub_date": "2026-12-03T19:52:46.549Z",
+  "version": "0.12.15",
+  "notes": "- **10 nouvelles bouteilles dans la bibliothèque** (profil exact au millimètre) : Champenoise STD,\n  Melody (Maya), Brouette, Magnum Collio 150 cl, Junior L.R.72, Bourgogne Antik 75 cl, Collio Pesante,\n  Verallia Méthode Trad. 77,5 CCH, Simona, Bourgogne Antik 300 cl.\n- **Teinte du verre propre à chaque modèle** : vert champagne, feuille morte, feuille de chêne, vert\n  antique, noir, cannelle, mi-blanc, extra-blanc (modifiable ensuite). Nouvelles pastilles de teinte\n  dans la rubrique Verre.\n- Étiquettes par défaut posées sur la bande la moins conique du corps (bouteilles au corps évasé).",
+  "pub_date": "2026-12-04T09:35:15.998Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZacnVJTFc2NWkwRS9QQjRncmF3TzV4Ykc2RWRxdjNOS1d1cUxSN1dndU80REZLejJ2blVXUlpLMnRwbGorNkdpYU1vM3FhYmZoWURRMVhINUhBa3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIwODc0CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTQKUmtZU3plRm95SjdWQzBuM1NleWxqZVZTQmFPTFBmZFczcjBRV0dWMTY4VHE4RDJUMVNacTJTSXJIRmNwTGVGeWV2UStyNEhMNzFkODV6OEdRenhNQ3c9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ042MUxvc2NNZmw0dnZqU0gzWlZRUHQ3dWk2LzRwd0JPZm5tNVk1TUEyR1l2VDNTd1FZK3oySlZoR3p3MzFtMDJwZzN4WTkvVHBkTEI5YkVTbVRZWlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc2ODg4CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTUKTTRZdzV3VWx1eHhrMHpUU2hEbytiUWdyMjhSMTAzMEJuNHl2VzdHR1Izb28xZ3NDM092bmFyVHFCdXh0SmpIQ0dXbVVhSHJQNmRzd2NvRWJYQlBSRGc9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.15_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0ZacnVJTFc2NWkwRS9QQjRncmF3TzV4Ykc2RWRxdjNOS1d1cUxSN1dndU80REZLejJ2blVXUlpLMnRwbGorNkdpYU1vM3FhYmZoWURRMVhINUhBa3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzIwODc0CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTQKUmtZU3plRm95SjdWQzBuM1NleWxqZVZTQmFPTFBmZFczcjBRV0dWMTY4VHE4RDJUMVNacTJTSXJIRmNwTGVGeWV2UStyNEhMNzFkODV6OEdRenhNQ3c9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ042MUxvc2NNZmw0dnZqU0gzWlZRUHQ3dWk2LzRwd0JPZm5tNVk1TUEyR1l2VDNTd1FZK3oySlZoR3p3MzFtMDJwZzN4WTkvVHBkTEI5YkVTbVRZWlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc2ODg4CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTUKTTRZdzV3VWx1eHhrMHpUU2hEbytiUWdyMjhSMTAzMEJuNHl2VzdHR1Izb28xZ3NDM092bmFyVHFCdXh0SmpIQ0dXbVVhSHJQNmRzd2NvRWJYQlBSRGc9PQo=",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.15_x64-setup.exe"
     }
   }
 }
