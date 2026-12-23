@@ -1,15 +1,15 @@
 {
-  "version": "0.12.16",
-  "notes": "- **Choix du modèle de bouteille en images** : dans Bouteille › Modèle, la liste déroulante est\n  remplacée par la fenêtre à silhouettes de « Nouveau projet » (modèles de série et bibliothèque, avec\n  hauteur et diamètre). L'habillage est gardé et replacé sur la nouvelle forme.",
-  "pub_date": "2026-12-04T23:02:32.684Z",
+  "version": "0.13.0",
+  "notes": "- **Vidéo du projet** (Exporter › Vidéo) : tour complet du produit, ou étui qui se plie, tourne et\n  s'ouvre ; .mp4 paysage, vertical, carré ou 4K, fabriqué sur le poste. Allure posée, lente ou vive ;\n  décor clair, sombre ou celui du projet ; images calculées en double finesse.\n- **Dossier de présentation** (Exporter › Dossier) : PDF A4 paysage avec votre logo, vues, étui, matières\n  et finitions, dimensions cotées, variantes.\n- **Variantes** (en tête des éléments) : Brut, Rosé, Blanc de Blancs… sur la même bouteille ; comparaison\n  côte à côte, recopie d'un élément dans toutes, choix de la variante dans la visionneuse partageable.\n- **Mentions obligatoires** (Projet et scène › Étiquetage) : liste à cocher, lecture des textes du PDF,\n  hauteur réelle des caractères mesurée sur le fichier et comparée au minimum.\n- **Bibliothèque de projets** : recherche par maison, cuvée, référence ou mois, avec vignette. Chaque\n  projet enregistré s'y range seul.\n- Volumes calculés sur la cavité du verre ; étiquette développée sur zone conique et gabarit à plat 1:1 ;\n  oreilles du couvercle pliées ; carton (g/m² et µ) lu dans le cartouche du fichier.\n- Planches A4 : le produit occupe enfin 86 % de la page (la caméra se plaçait deux fois trop loin).",
+  "pub_date": "2026-12-23T22:43:57.503Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0MrclA4UE1rL3ZxUGtxZWFjTGVzcmFrQkF6dHlTSjFDUmlCYlJNN2t1UFR2ME5kNzhmTzFQS0lxQUZGazFvWVcvb3BIRVZRb202SWNwNVdXa2VNY3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI1MzI1CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTYKV21tZUhyejN0cmx1dnFYZVVXRC9WeWNDdGFNb3hVYVp6dVdmSGcrblFKY2VuTjdmTTNUMHhrY0VWaURNL292R1BYWlpGV0U1N2FVcEphQVU1WS8yRGc9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0hBR1BFNGl3UnFGZXkvZ3hOSVZrQzl4RWxneEVOTDA1QjJCcjRESjhlZkwwVTRidFVnTDlNTjZvZ0Vxc25YRG1mVDBBbHllM0d3Q1BTbHgzYnJzdXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY1NzM2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCkhBeXdkTFhka2toUEJtSU1TUVEzdVFxQko2ZlRxSTRyKzI2M0lDakNyNGp5RlE1TFAweWVpeC9EWE9teVMxeFVnVW1Ea0lBMjNmZEdIYkJwVy9EOUFnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0MrclA4UE1rL3ZxUGtxZWFjTGVzcmFrQkF6dHlTSjFDUmlCYlJNN2t1UFR2ME5kNzhmTzFQS0lxQUZGazFvWVcvb3BIRVZRb202SWNwNVdXa2VNY3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDI1MzI1CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTIuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMTYKV21tZUhyejN0cmx1dnFYZVVXRC9WeWNDdGFNb3hVYVp6dVdmSGcrblFKY2VuTjdmTTNUMHhrY0VWaURNL292R1BYWlpGV0U1N2FVcEphQVU1WS8yRGc9PQo=",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.12.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0hBR1BFNGl3UnFGZXkvZ3hOSVZrQzl4RWxneEVOTDA1QjJCcjRESjhlZkwwVTRidFVnTDlNTjZvZ0Vxc25YRG1mVDBBbHllM0d3Q1BTbHgzYnJzdXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY1NzM2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCkhBeXdkTFhka2toUEJtSU1TUVEzdVFxQko2ZlRxSTRyKzI2M0lDakNyNGp5RlE1TFAweWVpeC9EWE9teVMxeFVnVW1Ea0lBMjNmZEdIYkJwVy9EOUFnPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.0_x64-setup.exe"
     }
   }
 }
