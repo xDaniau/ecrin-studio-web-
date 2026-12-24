@@ -1,15 +1,15 @@
 {
-  "version": "0.13.0",
-  "notes": "- **Vidéo du projet** (Exporter › Vidéo) : tour complet du produit, ou étui qui se plie, tourne et\n  s'ouvre ; .mp4 paysage, vertical, carré ou 4K, fabriqué sur le poste. Allure posée, lente ou vive ;\n  décor clair, sombre ou celui du projet ; images calculées en double finesse.\n- **Dossier de présentation** (Exporter › Dossier) : PDF A4 paysage avec votre logo, vues, étui, matières\n  et finitions, dimensions cotées, variantes.\n- **Variantes** (en tête des éléments) : Brut, Rosé, Blanc de Blancs… sur la même bouteille ; comparaison\n  côte à côte, recopie d'un élément dans toutes, choix de la variante dans la visionneuse partageable.\n- **Mentions obligatoires** (Projet et scène › Étiquetage) : liste à cocher, lecture des textes du PDF,\n  hauteur réelle des caractères mesurée sur le fichier et comparée au minimum.\n- **Bibliothèque de projets** : recherche par maison, cuvée, référence ou mois, avec vignette. Chaque\n  projet enregistré s'y range seul.\n- Volumes calculés sur la cavité du verre ; étiquette développée sur zone conique et gabarit à plat 1:1 ;\n  oreilles du couvercle pliées ; carton (g/m² et µ) lu dans le cartouche du fichier.\n- Planches A4 : le produit occupe enfin 86 % de la page (la caméra se plaçait deux fois trop loin).",
-  "pub_date": "2026-12-23T22:43:57.503Z",
+  "version": "0.13.1",
+  "notes": "- **L'étui ne touche plus la bouteille quand le format change** (magnum, 1,5 L…) : l'écart entre les deux\n  est conservé, quels que soient la bouteille, l'étui importé ou ses dimensions. Les anciens projets où ils\n  se touchaient sont écartés à l'ouverture.\n- Réglage « Écart » (Étui › Présentation) : il indique l'espace visible entre le verre et le carton.",
+  "pub_date": "2026-12-24T11:18:14.574Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0hBR1BFNGl3UnFGZXkvZ3hOSVZrQzl4RWxneEVOTDA1QjJCcjRESjhlZkwwVTRidFVnTDlNTjZvZ0Vxc25YRG1mVDBBbHllM0d3Q1BTbHgzYnJzdXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY1NzM2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCkhBeXdkTFhka2toUEJtSU1TUVEzdVFxQko2ZlRxSTRyKzI2M0lDakNyNGp5RlE1TFAweWVpeC9EWE9teVMxeFVnVW1Ea0lBMjNmZEdIYkJwVy9EOUFnPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0NWdSs3Rml1a05vOGNheVFEb3JyYmZQVWxSY3VwcVdBblRSL3NCWmxzVWR4d29PWVV5dS9NNWw3TGZ5NjZISW1aRk1vQ2FidW8rR0dsRUE0cG1LU3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTExMDU4CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCitaSmdseUcxdzdUWGNMdkU5TWdtTnlhMXFjMnhManU3T3dCVXJkWUQ0Y1lqNHFuVmlaalR2UFMrWVFHNVJ4TUNxWUtNSnlwKzEzbFIzNnVram91ZEJ3PT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0hBR1BFNGl3UnFGZXkvZ3hOSVZrQzl4RWxneEVOTDA1QjJCcjRESjhlZkwwVTRidFVnTDlNTjZvZ0Vxc25YRG1mVDBBbHllM0d3Q1BTbHgzYnJzdXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY1NzM2CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4wCkhBeXdkTFhka2toUEJtSU1TUVEzdVFxQko2ZlRxSTRyKzI2M0lDakNyNGp5RlE1TFAweWVpeC9EWE9teVMxeFVnVW1Ea0lBMjNmZEdIYkJwVy9EOUFnPT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0NWdSs3Rml1a05vOGNheVFEb3JyYmZQVWxSY3VwcVdBblRSL3NCWmxzVWR4d29PWVV5dS9NNWw3TGZ5NjZISW1aRk1vQ2FidW8rR0dsRUE0cG1LU3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTExMDU4CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCitaSmdseUcxdzdUWGNMdkU5TWdtTnlhMXFjMnhManU3T3dCVXJkWUQ0Y1lqNHFuVmlaalR2UFMrWVFHNVJ4TUNxWUtNSnlwKzEzbFIzNnVram91ZEJ3PT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.1_x64-setup.exe"
     }
   }
 }
