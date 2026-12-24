@@ -1,15 +1,15 @@
 {
-  "version": "0.13.1",
-  "notes": "- **L'étui ne touche plus la bouteille quand le format change** (magnum, 1,5 L…) : l'écart entre les deux\n  est conservé, quels que soient la bouteille, l'étui importé ou ses dimensions. Les anciens projets où ils\n  se touchaient sont écartés à l'ouverture.\n- Réglage « Écart » (Étui › Présentation) : il indique l'espace visible entre le verre et le carton.",
-  "pub_date": "2026-12-24T11:18:14.574Z",
+  "version": "0.13.2",
+  "notes": "- **Barre de chargement à l'import** (étui, étiquettes, collerette, visuels, modèles 3D) : nom du fichier,\r\n  étape en cours et pourcentage, jusqu'à la mise en place dans la vue 3D.\r\n- **Collerette lisse sur la coiffe** : plus de bourrelet. Le papier est posé au ras de la feuille, qui\r\n  s'aplatit dessous, et passe en pente douce du verre à la coiffe. Dans un ancien projet, si la jonction\r\n  au dos s'est décalée : Collerette › « Réinitialiser la position ».",
+  "pub_date": "2026-12-24T13:40:37.688Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0NWdSs3Rml1a05vOGNheVFEb3JyYmZQVWxSY3VwcVdBblRSL3NCWmxzVWR4d29PWVV5dS9NNWw3TGZ5NjZISW1aRk1vQ2FidW8rR0dsRUE0cG1LU3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTExMDU4CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCitaSmdseUcxdzdUWGNMdkU5TWdtTnlhMXFjMnhManU3T3dCVXJkWUQ0Y1lqNHFuVmlaalR2UFMrWVFHNVJ4TUNxWUtNSnlwKzEzbFIzNnVram91ZEJ3PT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0xJZ09Lcmx2TkoxeVltWGE4emR3dlhrcFd4akFVMlUyNGNIeVFOY1JCOHRpL1NreFJremhoR3d0WVVpYUVscy9qRlVHWHBIakRaNStKMWo4OVBaRFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE5NTgxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4yCm9ncFpqOEVDT3RJclppZzNDZVhDVmRQSi9xOEtTRWtpYlNHNUt1Q3JKN3kxSjZRa09zUFZRNHRwZUdyQTBLN2ozTWhVR08rbFNKWUZFNUltR3Y3b0FRPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0NWdSs3Rml1a05vOGNheVFEb3JyYmZQVWxSY3VwcVdBblRSL3NCWmxzVWR4d29PWVV5dS9NNWw3TGZ5NjZISW1aRk1vQ2FidW8rR0dsRUE0cG1LU3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTExMDU4CWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4xCitaSmdseUcxdzdUWGNMdkU5TWdtTnlhMXFjMnhManU3T3dCVXJkWUQ0Y1lqNHFuVmlaalR2UFMrWVFHNVJ4TUNxWUtNSnlwKzEzbFIzNnVram91ZEJ3PT0K",
-      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVjVqOU54WEJnZ0xJZ09Lcmx2TkoxeVltWGE4emR3dlhrcFd4akFVMlUyNGNIeVFOY1JCOHRpL1NreFJremhoR3d0WVVpYUVscy9qRlVHWHBIakRaNStKMWo4OVBaRFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE5NTgxCWZpbGU6RWNyaW4gU3R1ZGlvXzAuMTMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMy4yCm9ncFpqOEVDT3RJclppZzNDZVhDVmRQSi9xOEtTRWtpYlNHNUt1Q3JKN3kxSjZRa09zUFZRNHRwZUdyQTBLN2ozTWhVR08rbFNKWUZFNUltR3Y3b0FRPT0K",
+      "url": "https://xdaniau.github.io/ecrin-studio-web-/mises-a-jour/Ecrin.Studio_0.13.2_x64-setup.exe"
     }
   }
 }
